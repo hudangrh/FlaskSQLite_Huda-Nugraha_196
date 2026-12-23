@@ -1,0 +1,11 @@
+
+CREATE TABLE IF NOT EXISTS books (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    judul VARCHAR(100) NOT NULL,
+    penulis VARCHAR(100) NOT NULL
+);
+
+INSERT INTO books (judul, penulis) VALUES
+('Python Flask', 'Huda'),
+('Programming Basic', 'Adit'),
+('Kotlin Programming', 'Arpa')
